@@ -3,3 +3,4 @@ __pycache__/
 environment_vars
 .venv/
 .env
+samples/
